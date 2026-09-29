@@ -1,0 +1,368 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-primary: #0a0d14;
+  --bg-secondary: #101624;
+  --bg-tertiary: #192237;
+  --border-color: #243049;
+  --accent-cyan: #06b6d4;
+  --accent-purple: #8b5cf6;
+  --accent-amber: #f59e0b;
+  --accent-emerald: #10b981;
+  --accent-rose: #f43f5e;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-primary);
+  color: #e2e8f0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0d14;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Markdown prose styling */
+.gdd-prose h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: #38bdf8;
+  border-bottom: 1px solid #1e293b;
+  padding-bottom: 0.5rem;
+}
+.gdd-prose h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #c084fc;
+}
+.gdd-prose h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  color: #34d399;
+}
+.gdd-prose p {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+.gdd-prose ul, .gdd-prose ol {
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+.gdd-prose li {
+  margin-bottom: 0.35rem;
+  color: #94a3b8;
+}
+.gdd-prose strong {
+  color: #f1f5f9;
+}
+.gdd-prose code {
+  background: #1e293b;
+  color: #38bdf8;
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+  font-family: 'JetBrains Mono', monospace;
+}
+.gdd-prose pre {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+.gdd-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+.gdd-prose th, .gdd-prose td {
+  border: 1px solid #334155;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+.gdd-prose th {
+  background: #1e293b;
+  color: #f8fafc;
+}
+
+/* =========================================================================
+   WORD / DOCUMENT STUDIO STYLING & MULTI-PAGE A4 ARCHITECTURE
+   ========================================================================= */
+
+.a4-sheet {
+  background-color: #ffffff;
+  color: #1e293b;
+  width: 816px;
+  min-height: 1056px;
+  box-shadow: 0 20px 45px -10px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.1);
+  font-family: 'PT Sans', sans-serif;
+  line-height: 1.6;
+  outline: none;
+  border-radius: 8px;
+  box-sizing: border-box;
+  position: relative;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.a4-sheet:focus-within {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 0 2px rgba(139, 92, 246, 0.5);
+}
+
+.a4-sheet h1 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-top: 1.4em;
+  margin-bottom: 0.5em;
+  text-transform: uppercase;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+.a4-sheet h2 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-top: 1.3em;
+  margin-bottom: 0.4em;
+}
+
+.a4-sheet h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #334155;
+  margin-top: 1.1em;
+  margin-bottom: 0.35em;
+}
+
+.a4-sheet p {
+  margin-bottom: 0.8em;
+  font-size: 14.5px;
+  color: #334155;
+}
+
+.a4-sheet strong {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.a4-sheet ul {
+  list-style-type: disc;
+  padding-left: 28px;
+  margin-bottom: 0.9em;
+}
+
+.a4-sheet ol {
+  list-style-type: decimal;
+  padding-left: 28px;
+  margin-bottom: 0.9em;
+}
+
+.a4-sheet li {
+  margin-bottom: 0.35em;
+  font-size: 14.5px;
+  color: #334155;
+}
+
+.a4-sheet blockquote {
+  border-left: 4px solid #8b5cf6;
+  background: #f8fafc;
+  padding: 10px 16px;
+  margin: 16px 0;
+  font-style: italic;
+  color: #475569;
+  border-radius: 0 8px 8px 0;
+}
+
+.a4-sheet .callout-note {
+  border-left: 4px solid #0284c7;
+  background-color: #f0f9ff;
+  padding: 12px 18px;
+  margin: 14px 0;
+  border-radius: 0 8px 8px 0;
+  font-size: 13.5px;
+  color: #0369a1;
+}
+
+.a4-sheet .callout-warn {
+  border-left: 4px solid #ea580c;
+  background-color: #fff7ed;
+  padding: 12px 18px;
+  margin: 14px 0;
+  border-radius: 0 8px 8px 0;
+  font-size: 13.5px;
+  color: #c2410c;
+}
+
+.a4-sheet table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 13px;
+}
+
+.a4-sheet th, .a4-sheet td {
+  border: 1px solid #cbd5e1;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.a4-sheet th {
+  background-color: #f1f5f9;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Dark Page Gap / Transition between A4 Sheets */
+.page-transition-gap {
+  height: 36px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 816px;
+}
+
+.page-transition-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: dashed 1px #334155;
+  border-top: 1px dashed #334155;
+  opacity: 0.6;
+}
+
+/* =========================================================================
+   PRINT / PDF STYLESHEET (@media print)
+   ========================================================================= */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 16mm 14mm 16mm 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+    line-height: 1.5 !important;
+  }
+
+  /* Hide everything not part of the document */
+  nav,
+  aside,
+  header,
+  .no-print,
+  .word-toolbar,
+  .page-transition-gap,
+  .bottom-status-bar,
+  .page-action-badge,
+  .fixed,
+  button {
+    display: none !important;
+  }
+
+  /* Expand document to fill page */
+  .word-document-container {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .a4-sheet {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    color: #111827 !important;
+    min-height: 98vh !important;
+    page-break-before: always !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    break-before: page !important;
+  }
+
+  .a4-sheet:first-child {
+    page-break-before: avoid !important;
+    break-before: avoid !important;
+  }
+
+  .a4-sheet h1 {
+    font-size: 18pt !important;
+    color: #111827 !important;
+    border-bottom: 1.5pt solid #94a3b8 !important;
+    page-break-after: avoid !important;
+    margin-top: 14pt !important;
+  }
+
+  .a4-sheet h2 {
+    font-size: 14pt !important;
+    color: #1f2937 !important;
+    page-break-after: avoid !important;
+    margin-top: 12pt !important;
+  }
+
+  .a4-sheet h3 {
+    font-size: 12pt !important;
+    page-break-after: avoid !important;
+  }
+
+  .a4-sheet p, .a4-sheet li {
+    font-size: 10.5pt !important;
+    color: #1f2937 !important;
+  }
+
+  .a4-sheet table {
+    width: 100% !important;
+    page-break-inside: avoid !important;
+    border: 1pt solid #94a3b8 !important;
+  }
+
+  .a4-sheet th, .a4-sheet td {
+    border: 1pt solid #cbd5e1 !important;
+    padding: 5pt 7pt !important;
+    font-size: 9.5pt !important;
+  }
+
+  .a4-sheet th {
+    background-color: #f1f5f9 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .callout-note, .callout-warn, blockquote {
+    page-break-inside: avoid !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
