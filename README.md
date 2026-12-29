@@ -11,7 +11,7 @@ Oyun fikirlerinizi endüstri standartlarında, çelişkisiz, uygulanabilir ve pr
 Geliştirme sunucusunu başlatmak için:
 
 ```bash
-cd C:\Users\Mustafa\.gemini\antigravity\scratch\game-design-core-ai
+cd C:\Users\***\.gemini\antigravity\scratch\***
 npm run dev
 ```
 
